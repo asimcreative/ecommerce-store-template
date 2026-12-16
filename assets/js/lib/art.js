@@ -217,10 +217,11 @@ function fallbackDraw(c, P, S) {
 
 /**
  * Returns an SVG string.
- * options: { art, color, view = 'front', label, uid }
+ * options: { art, color, view = 'front', label, uid, cover }
  * uid keeps gradient and pattern ids unique when many drawings share a page.
+ * cover: true fills a box of any shape (like CSS object-fit: cover).
  */
-export function productArt({ art, color, view = 'front', label = '', uid = 'a' }) {
+export function productArt({ art, color, view = 'front', label = '', uid = 'a', cover = false }) {
   const c = palette(color);
   const id = String(uid).replace(/[^a-zA-Z0-9_-]/g, '') || 'a';
   const P = `${id}-p`;
@@ -249,7 +250,8 @@ export function productArt({ art, color, view = 'front', label = '', uid = 'a' }
   }
   const title = label ? `<title>${escapeXml(label)}</title>` : '';
   const a11y = label ? `role="img" aria-label="${escapeXml(label)}"` : 'aria-hidden="true"';
-  return `<svg class="art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" ${a11y} focusable="false">${title}${defs}<rect width="400" height="500" fill="url(#${G})"/>${body}</svg>`;
+  const fit = cover ? ' preserveAspectRatio="xMidYMid slice"' : '';
+  return `<svg class="art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500"${fit} ${a11y} focusable="false">${title}${defs}<rect width="400" height="500" fill="url(#${G})"/>${body}</svg>`;
 }
 
 /** Small round swatch for colour pickers and cart lines. */

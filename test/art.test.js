@@ -60,3 +60,8 @@ test('unknown art types and colours fall back safely', () => {
 test('every product in the demo data has art', () => {
   for (const product of products) assert.ok(ART_TYPES.includes(product.art), `${product.id}: ${product.art}`);
 });
+
+test('cover fills the box like object-fit: cover', () => {
+  assert.match(productArt({ art: 'rug', color: '#7c2335', cover: true }), /viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"/);
+  assert.doesNotMatch(productArt({ art: 'rug', color: '#7c2335' }), /preserveAspectRatio/);
+});
