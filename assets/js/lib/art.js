@@ -126,7 +126,7 @@ const DRAW = {
       <path d="M${x + 6} 150H${x + 116}V200H${x + 6}Z" fill="${c.dark}"/><path d="M${x + 6} 150H${x + 116}V200H${x + 6}Z" fill="url(#${P})"/>
       <path d="M${x + 22} 240H${x + 102}V270H${x + 22}Z" fill="${c.dark}"/><rect x="${x + 90}" y="236" width="18" height="38" rx="3" fill="none" stroke="#d8b25a" stroke-width="5"/>
       <path d="M${x + 30} 120Q${x + 59} 100 ${x + 88} 120" fill="none" stroke="${c.line}" stroke-width="3" stroke-dasharray="3 6"/>`;
-    return `<g>${one(76)}${one(214)}</g><path d="M60 80H340V430H60Z" fill="url(#${S})" opacity=".5"/>`;
+    return `<g>${one(76)}${one(214)}</g>`;
   },
   watch: (c, P, S) => `<rect x="160" y="30" width="80" height="440" rx="30" fill="${c.dark}"/>
       <g stroke="${c.base}" stroke-width="2" opacity=".6">${Array.from({ length: 6 }, (_, i) => `<path d="M168 ${70 + i * 22}H232M168 ${330 + i * 22}H232"/>`).join('')}</g>
