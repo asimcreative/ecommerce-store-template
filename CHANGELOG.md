@@ -1,0 +1,19 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## 1.0.0 - 2026-12-16
+
+### Added
+
+- Home page (`index.html`): hero, store perks, category tiles, bestsellers, a discount code banner, new arrivals and a newsletter form.
+- Category and search page (`category.html`): filters for category, price, size, colour, stock and sale, five sort orders, filter chips, pagination, a filter drawer on small screens and state kept in the URL.
+- Product page (`product.html`): gallery with front, close-up and fabric views, colour and size variants with stock per variant, variant prices, quantity stepper, add to cart and related products.
+- Cart (`cart.html`): quantity steppers capped at stock, stock warnings, discount codes (percent, fixed and free delivery), free delivery progress and sale savings, saved in `localStorage` and synced across tabs.
+- Checkout (`checkout.html`): 172 Pakistani cities grouped by province, delivery fees and times by city zone, cash on delivery with a fee and an order limit, bank transfer, mobile wallet, live totals and accessible validation.
+- Order success page (`success.html`) with next steps per payment method, bank details, receipt, print and a WhatsApp order summary, plus a self-contained 404 page.
+- Pure modules with `node:test` unit tests: `money.js`, `catalog.js`, `url-state.js`, `cart.js`, `checkout.js` and `art.js` (SVG product art).
+- Light and dark themes with no flash on load, responsive layout down to 360px, reduced motion support.
+- `npm test`: html-validate on every page plus site checks for links, external requests, meta tags, labels, the shared header and footer, and demo data.
+- `npm start`: zero-dependency local preview server.
