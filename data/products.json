@@ -1,0 +1,2056 @@
+[
+  {
+    "id": "p-101",
+    "slug": "embroidered-lawn-3-piece-suit",
+    "name": "Embroidered Lawn 3-Piece Suit",
+    "category": "women",
+    "art": "suit",
+    "price": 5990,
+    "compareAt": 7490,
+    "rating": 4.7,
+    "reviews": 214,
+    "added": "2026-11-28",
+    "featured": true,
+    "description": "Stitched three-piece lawn suit with an embroidered neckline, printed chiffon dupatta and straight trousers. Light, breathable and made for long summer days.",
+    "details": [
+      "Fabric: 100% cotton lawn",
+      "Dupatta: printed chiffon",
+      "Fit: regular, shirt length 42 in",
+      "Care: gentle machine wash, cold"
+    ],
+    "colors": [
+      {
+        "name": "Mint",
+        "hex": "#7cc7a8"
+      },
+      {
+        "name": "Blush",
+        "hex": "#e8a0a8"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#e9dfc8"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "P-101-MINT-XS",
+        "color": "Mint",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "P-101-MINT-S",
+        "color": "Mint",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "P-101-MINT-M",
+        "color": "Mint",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "sku": "P-101-MINT-L",
+        "color": "Mint",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "P-101-MINT-XL",
+        "color": "Mint",
+        "size": "XL",
+        "stock": 19
+      },
+      {
+        "sku": "P-101-BLUSH-XS",
+        "color": "Blush",
+        "size": "XS",
+        "stock": 17
+      },
+      {
+        "sku": "P-101-BLUSH-S",
+        "color": "Blush",
+        "size": "S",
+        "stock": 20
+      },
+      {
+        "sku": "P-101-BLUSH-M",
+        "color": "Blush",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "P-101-BLUSH-L",
+        "color": "Blush",
+        "size": "L",
+        "stock": 17
+      },
+      {
+        "sku": "P-101-BLUSH-XL",
+        "color": "Blush",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "P-101-IVORY-XS",
+        "color": "Ivory",
+        "size": "XS",
+        "stock": 13
+      },
+      {
+        "sku": "P-101-IVORY-S",
+        "color": "Ivory",
+        "size": "S",
+        "stock": 20
+      },
+      {
+        "sku": "P-101-IVORY-M",
+        "color": "Ivory",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "P-101-IVORY-L",
+        "color": "Ivory",
+        "size": "L",
+        "stock": 17
+      },
+      {
+        "sku": "P-101-IVORY-XL",
+        "color": "Ivory",
+        "size": "XL",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "p-102",
+    "slug": "printed-cambric-kurti",
+    "name": "Printed Cambric Kurti",
+    "category": "women",
+    "art": "kurti",
+    "price": 2490,
+    "rating": 4.4,
+    "reviews": 96,
+    "added": "2026-12-05",
+    "featured": false,
+    "description": "A-line cambric kurti with an all-over block print and three-quarter sleeves. Pair it with jeans or cigarette pants.",
+    "details": [
+      "Fabric: cotton cambric",
+      "Length: 38 in",
+      "Sleeves: three-quarter",
+      "Care: machine wash, cold"
+    ],
+    "colors": [
+      {
+        "name": "Mustard",
+        "hex": "#d5a021"
+      },
+      {
+        "name": "Teal",
+        "hex": "#1f7a7a"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#d46a8c"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "P-102-MUSTARD-XS",
+        "color": "Mustard",
+        "size": "XS",
+        "stock": 22
+      },
+      {
+        "sku": "P-102-MUSTARD-S",
+        "color": "Mustard",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "P-102-MUSTARD-M",
+        "color": "Mustard",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "sku": "P-102-MUSTARD-L",
+        "color": "Mustard",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "sku": "P-102-MUSTARD-XL",
+        "color": "Mustard",
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "sku": "P-102-TEAL-XS",
+        "color": "Teal",
+        "size": "XS",
+        "stock": 15
+      },
+      {
+        "sku": "P-102-TEAL-S",
+        "color": "Teal",
+        "size": "S",
+        "stock": 21
+      },
+      {
+        "sku": "P-102-TEAL-M",
+        "color": "Teal",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "P-102-TEAL-L",
+        "color": "Teal",
+        "size": "L",
+        "stock": 15
+      },
+      {
+        "sku": "P-102-TEAL-XL",
+        "color": "Teal",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "P-102-PINK-XS",
+        "color": "Rose pink",
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "sku": "P-102-PINK-S",
+        "color": "Rose pink",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "P-102-PINK-M",
+        "color": "Rose pink",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "sku": "P-102-PINK-L",
+        "color": "Rose pink",
+        "size": "L",
+        "stock": 22
+      },
+      {
+        "sku": "P-102-PINK-XL",
+        "color": "Rose pink",
+        "size": "XL",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "p-103",
+    "slug": "chiffon-dupatta-with-lace-border",
+    "name": "Chiffon Dupatta with Lace Border",
+    "category": "women",
+    "art": "shawl",
+    "price": 1890,
+    "compareAt": 2290,
+    "rating": 4.5,
+    "reviews": 61,
+    "added": "2026-10-12",
+    "featured": false,
+    "description": "Soft chiffon dupatta finished with a delicate lace border. Long enough to drape over the head or shoulders.",
+    "details": [
+      "Fabric: chiffon",
+      "Size: 2.5 m x 1 m",
+      "Border: lace on both ends",
+      "Care: dry clean recommended"
+    ],
+    "colors": [
+      {
+        "name": "Blush",
+        "hex": "#e8a0a8"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#e9dfc8"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7c2335"
+      },
+      {
+        "name": "Black",
+        "hex": "#26262b"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-103-BLUSH",
+        "color": "Blush",
+        "stock": 9
+      },
+      {
+        "sku": "P-103-IVORY",
+        "color": "Ivory",
+        "stock": 12
+      },
+      {
+        "sku": "P-103-MAROON",
+        "color": "Maroon",
+        "stock": 14
+      },
+      {
+        "sku": "P-103-BLACK",
+        "color": "Black",
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "id": "p-104",
+    "slug": "pashmina-blend-shawl",
+    "name": "Pashmina Blend Shawl",
+    "category": "women",
+    "art": "shawl",
+    "price": 6500,
+    "rating": 4.8,
+    "reviews": 140,
+    "added": "2026-11-02",
+    "featured": true,
+    "description": "Warm pashmina blend shawl with fine paisley weave and twisted fringes. A winter staple for weddings and evenings out.",
+    "details": [
+      "Fabric: pashmina and wool blend",
+      "Size: 2 m x 1 m",
+      "Weave: paisley jacquard",
+      "Care: dry clean only"
+    ],
+    "colors": [
+      {
+        "name": "Camel",
+        "hex": "#b58a5a"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7c2335"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#45474f"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-104-CAMEL",
+        "color": "Camel",
+        "stock": 13
+      },
+      {
+        "sku": "P-104-MAROON",
+        "color": "Maroon",
+        "stock": 16
+      },
+      {
+        "sku": "P-104-CHARCOAL",
+        "color": "Charcoal",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "id": "p-105",
+    "slug": "embellished-khussa",
+    "name": "Embellished Khussa",
+    "category": "women",
+    "art": "khussa",
+    "price": 3290,
+    "compareAt": 3990,
+    "rating": 4.6,
+    "reviews": 178,
+    "added": "2026-09-18",
+    "featured": true,
+    "description": "Handmade leather khussa with zari embroidery and a cushioned insole. Comfortable enough for a full day of festivities.",
+    "details": [
+      "Upper: leather with zari work",
+      "Insole: cushioned foam",
+      "Sole: stitched leather",
+      "Made in Multan"
+    ],
+    "colors": [
+      {
+        "name": "Gold",
+        "hex": "#c9a24a"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7c2335"
+      },
+      {
+        "name": "Black",
+        "hex": "#26262b"
+      }
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "variants": [
+      {
+        "sku": "P-105-GOLD-36",
+        "color": "Gold",
+        "size": "36",
+        "stock": 17
+      },
+      {
+        "sku": "P-105-GOLD-37",
+        "color": "Gold",
+        "size": "37",
+        "stock": 11
+      },
+      {
+        "sku": "P-105-GOLD-38",
+        "color": "Gold",
+        "size": "38",
+        "stock": 9
+      },
+      {
+        "sku": "P-105-GOLD-39",
+        "color": "Gold",
+        "size": "39",
+        "stock": 11
+      },
+      {
+        "sku": "P-105-GOLD-40",
+        "color": "Gold",
+        "size": "40",
+        "stock": 11
+      },
+      {
+        "sku": "P-105-GOLD-41",
+        "color": "Gold",
+        "size": "41",
+        "stock": 21
+      },
+      {
+        "sku": "P-105-MAROON-36",
+        "color": "Maroon",
+        "size": "36",
+        "stock": 0
+      },
+      {
+        "sku": "P-105-MAROON-37",
+        "color": "Maroon",
+        "size": "37",
+        "stock": 5
+      },
+      {
+        "sku": "P-105-MAROON-38",
+        "color": "Maroon",
+        "size": "38",
+        "stock": 7
+      },
+      {
+        "sku": "P-105-MAROON-39",
+        "color": "Maroon",
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "sku": "P-105-MAROON-40",
+        "color": "Maroon",
+        "size": "40",
+        "stock": 8
+      },
+      {
+        "sku": "P-105-MAROON-41",
+        "color": "Maroon",
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "sku": "P-105-BLACK-36",
+        "color": "Black",
+        "size": "36",
+        "stock": 15
+      },
+      {
+        "sku": "P-105-BLACK-37",
+        "color": "Black",
+        "size": "37",
+        "stock": 3
+      },
+      {
+        "sku": "P-105-BLACK-38",
+        "color": "Black",
+        "size": "38",
+        "stock": 21
+      },
+      {
+        "sku": "P-105-BLACK-39",
+        "color": "Black",
+        "size": "39",
+        "stock": 22
+      },
+      {
+        "sku": "P-105-BLACK-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 9
+      },
+      {
+        "sku": "P-105-BLACK-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p-106",
+    "slug": "leather-tote-handbag",
+    "name": "Leather Tote Handbag",
+    "category": "women",
+    "art": "handbag",
+    "price": 7990,
+    "compareAt": 9490,
+    "rating": 4.3,
+    "reviews": 52,
+    "added": "2026-12-08",
+    "featured": false,
+    "description": "Structured tote with a zip top, inside pockets and a detachable strap. Fits a 13 inch laptop.",
+    "details": [
+      "Material: genuine cow leather",
+      "Size: 36 x 28 x 13 cm",
+      "Lining: cotton twill",
+      "Hardware: brass finish"
+    ],
+    "colors": [
+      {
+        "name": "Camel",
+        "hex": "#b58a5a"
+      },
+      {
+        "name": "Black",
+        "hex": "#26262b"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7c2335"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-106-CAMEL",
+        "color": "Camel",
+        "stock": 1
+      },
+      {
+        "sku": "P-106-BLACK",
+        "color": "Black",
+        "stock": 0
+      },
+      {
+        "sku": "P-106-MAROON",
+        "color": "Maroon",
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "id": "p-201",
+    "slug": "classic-cotton-kurta",
+    "name": "Classic Cotton Kurta",
+    "category": "men",
+    "art": "kurta",
+    "price": 2990,
+    "rating": 4.5,
+    "reviews": 302,
+    "added": "2026-08-30",
+    "featured": true,
+    "description": "Everyday cotton kurta with a band collar, side pockets and a hidden placket. Soft from the first wear.",
+    "details": [
+      "Fabric: 100% cotton",
+      "Collar: band",
+      "Fit: regular",
+      "Care: machine wash, warm"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#f2f1ec"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#8fb8de"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#45474f"
+      },
+      {
+        "name": "Olive",
+        "hex": "#7a7a3a"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "P-201-WHITE-S",
+        "color": "White",
+        "size": "S",
+        "stock": 13
+      },
+      {
+        "sku": "P-201-WHITE-M",
+        "color": "White",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "sku": "P-201-WHITE-L",
+        "color": "White",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "P-201-WHITE-XL",
+        "color": "White",
+        "size": "XL",
+        "stock": 21
+      },
+      {
+        "sku": "P-201-WHITE-XXL",
+        "color": "White",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "P-201-SKY-S",
+        "color": "Sky blue",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "P-201-SKY-M",
+        "color": "Sky blue",
+        "size": "M",
+        "stock": 16
+      },
+      {
+        "sku": "P-201-SKY-L",
+        "color": "Sky blue",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "sku": "P-201-SKY-XL",
+        "color": "Sky blue",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "P-201-SKY-XXL",
+        "color": "Sky blue",
+        "size": "XXL",
+        "stock": 15
+      },
+      {
+        "sku": "P-201-CHARCOAL-S",
+        "color": "Charcoal",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "P-201-CHARCOAL-M",
+        "color": "Charcoal",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "P-201-CHARCOAL-L",
+        "color": "Charcoal",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "P-201-CHARCOAL-XL",
+        "color": "Charcoal",
+        "size": "XL",
+        "stock": 18
+      },
+      {
+        "sku": "P-201-CHARCOAL-XXL",
+        "color": "Charcoal",
+        "size": "XXL",
+        "stock": 13
+      },
+      {
+        "sku": "P-201-OLIVE-S",
+        "color": "Olive",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "P-201-OLIVE-M",
+        "color": "Olive",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "P-201-OLIVE-L",
+        "color": "Olive",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "sku": "P-201-OLIVE-XL",
+        "color": "Olive",
+        "size": "XL",
+        "stock": 21
+      },
+      {
+        "sku": "P-201-OLIVE-XXL",
+        "color": "Olive",
+        "size": "XXL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p-202",
+    "slug": "wash-and-wear-shalwar-kameez",
+    "name": "Wash and Wear Shalwar Kameez",
+    "category": "men",
+    "art": "kurta",
+    "price": 4490,
+    "compareAt": 5290,
+    "rating": 4.6,
+    "reviews": 187,
+    "added": "2026-11-15",
+    "featured": false,
+    "description": "Crease-resistant wash and wear suit with a classic collar and straight shalwar. Ready for Friday prayers and office days alike.",
+    "details": [
+      "Fabric: poly-viscose wash and wear",
+      "Collar: classic shirt collar",
+      "Includes: kameez and shalwar",
+      "Care: machine wash, no iron needed"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#f2f1ec"
+      },
+      {
+        "name": "Grey",
+        "hex": "#8a8d93"
+      },
+      {
+        "name": "Navy",
+        "hex": "#22305a"
+      },
+      {
+        "name": "Brown",
+        "hex": "#6b4428"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "P-202-WHITE-S",
+        "color": "White",
+        "size": "S",
+        "stock": 21
+      },
+      {
+        "sku": "P-202-WHITE-M",
+        "color": "White",
+        "size": "M",
+        "stock": 23
+      },
+      {
+        "sku": "P-202-WHITE-L",
+        "color": "White",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "P-202-WHITE-XL",
+        "color": "White",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "P-202-WHITE-XXL",
+        "color": "White",
+        "size": "XXL",
+        "stock": 11
+      },
+      {
+        "sku": "P-202-GREY-S",
+        "color": "Grey",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "P-202-GREY-M",
+        "color": "Grey",
+        "size": "M",
+        "stock": 15
+      },
+      {
+        "sku": "P-202-GREY-L",
+        "color": "Grey",
+        "size": "L",
+        "stock": 16
+      },
+      {
+        "sku": "P-202-GREY-XL",
+        "color": "Grey",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "sku": "P-202-GREY-XXL",
+        "color": "Grey",
+        "size": "XXL",
+        "stock": 12
+      },
+      {
+        "sku": "P-202-NAVY-S",
+        "color": "Navy",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "P-202-NAVY-M",
+        "color": "Navy",
+        "size": "M",
+        "stock": 23
+      },
+      {
+        "sku": "P-202-NAVY-L",
+        "color": "Navy",
+        "size": "L",
+        "stock": 21
+      },
+      {
+        "sku": "P-202-NAVY-XL",
+        "color": "Navy",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "P-202-NAVY-XXL",
+        "color": "Navy",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "P-202-BROWN-S",
+        "color": "Brown",
+        "size": "S",
+        "stock": 15
+      },
+      {
+        "sku": "P-202-BROWN-M",
+        "color": "Brown",
+        "size": "M",
+        "stock": 22
+      },
+      {
+        "sku": "P-202-BROWN-L",
+        "color": "Brown",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "P-202-BROWN-XL",
+        "color": "Brown",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "P-202-BROWN-XXL",
+        "color": "Brown",
+        "size": "XXL",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "id": "p-203",
+    "slug": "wool-blend-waistcoat",
+    "name": "Wool Blend Waistcoat",
+    "category": "men",
+    "art": "waistcoat",
+    "price": 5490,
+    "compareAt": 6490,
+    "rating": 4.7,
+    "reviews": 88,
+    "added": "2026-12-01",
+    "featured": true,
+    "description": "Tailored waistcoat with a mandarin collar and textured weave. Layer it over any kurta for weddings and events.",
+    "details": [
+      "Fabric: wool and polyester blend",
+      "Lining: satin",
+      "Buttons: horn finish",
+      "Care: dry clean only"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#45474f"
+      },
+      {
+        "name": "Navy",
+        "hex": "#22305a"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7c2335"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "sku": "P-203-CHARCOAL-S",
+        "color": "Charcoal",
+        "size": "S",
+        "stock": 14
+      },
+      {
+        "sku": "P-203-CHARCOAL-M",
+        "color": "Charcoal",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "P-203-CHARCOAL-L",
+        "color": "Charcoal",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "sku": "P-203-CHARCOAL-XL",
+        "color": "Charcoal",
+        "size": "XL",
+        "stock": 14
+      },
+      {
+        "sku": "P-203-NAVY-S",
+        "color": "Navy",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "sku": "P-203-NAVY-M",
+        "color": "Navy",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "sku": "P-203-NAVY-L",
+        "color": "Navy",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "P-203-NAVY-XL",
+        "color": "Navy",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "P-203-MAROON-S",
+        "color": "Maroon",
+        "size": "S",
+        "stock": 20
+      },
+      {
+        "sku": "P-203-MAROON-M",
+        "color": "Maroon",
+        "size": "M",
+        "stock": 22
+      },
+      {
+        "sku": "P-203-MAROON-L",
+        "color": "Maroon",
+        "size": "L",
+        "stock": 23
+      },
+      {
+        "sku": "P-203-MAROON-XL",
+        "color": "Maroon",
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p-204",
+    "slug": "peshawari-chappal",
+    "name": "Peshawari Chappal",
+    "category": "men",
+    "art": "chappal",
+    "price": 3990,
+    "rating": 4.8,
+    "reviews": 412,
+    "added": "2026-07-21",
+    "featured": true,
+    "description": "Hand-stitched Peshawari chappal with a double sole and a buckle strap. Built to last for years.",
+    "details": [
+      "Upper: full-grain leather",
+      "Sole: double layer, hand-stitched",
+      "Made in Peshawar",
+      "Tip: size down if between sizes"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#6b4428"
+      },
+      {
+        "name": "Black",
+        "hex": "#26262b"
+      },
+      {
+        "name": "Camel",
+        "hex": "#b58a5a"
+      }
+    ],
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "variants": [
+      {
+        "sku": "P-204-BROWN-40",
+        "color": "Brown",
+        "size": "40",
+        "stock": 16
+      },
+      {
+        "sku": "P-204-BROWN-41",
+        "color": "Brown",
+        "size": "41",
+        "stock": 21
+      },
+      {
+        "sku": "P-204-BROWN-42",
+        "color": "Brown",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "sku": "P-204-BROWN-43",
+        "color": "Brown",
+        "size": "43",
+        "stock": 1
+      },
+      {
+        "sku": "P-204-BROWN-44",
+        "color": "Brown",
+        "size": "44",
+        "stock": 0
+      },
+      {
+        "sku": "P-204-BROWN-45",
+        "color": "Brown",
+        "size": "45",
+        "stock": 0
+      },
+      {
+        "sku": "P-204-BLACK-40",
+        "color": "Black",
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "sku": "P-204-BLACK-41",
+        "color": "Black",
+        "size": "41",
+        "stock": 22
+      },
+      {
+        "sku": "P-204-BLACK-42",
+        "color": "Black",
+        "size": "42",
+        "stock": 1
+      },
+      {
+        "sku": "P-204-BLACK-43",
+        "color": "Black",
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "sku": "P-204-BLACK-44",
+        "color": "Black",
+        "size": "44",
+        "stock": 2
+      },
+      {
+        "sku": "P-204-BLACK-45",
+        "color": "Black",
+        "size": "45",
+        "stock": 12
+      },
+      {
+        "sku": "P-204-CAMEL-40",
+        "color": "Camel",
+        "size": "40",
+        "stock": 19
+      },
+      {
+        "sku": "P-204-CAMEL-41",
+        "color": "Camel",
+        "size": "41",
+        "stock": 12
+      },
+      {
+        "sku": "P-204-CAMEL-42",
+        "color": "Camel",
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "sku": "P-204-CAMEL-43",
+        "color": "Camel",
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "sku": "P-204-CAMEL-44",
+        "color": "Camel",
+        "size": "44",
+        "stock": 7
+      },
+      {
+        "sku": "P-204-CAMEL-45",
+        "color": "Camel",
+        "size": "45",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "id": "p-205",
+    "slug": "karandi-winter-kurta",
+    "name": "Karandi Winter Kurta",
+    "category": "men",
+    "art": "kurta",
+    "price": 3790,
+    "compareAt": 4490,
+    "rating": 4.4,
+    "reviews": 73,
+    "added": "2026-12-10",
+    "featured": false,
+    "description": "Medium-weight karandi kurta with a soft hand feel. Warm enough for cold evenings in Lahore and Islamabad.",
+    "details": [
+      "Fabric: karandi blend",
+      "Collar: band",
+      "Fit: regular",
+      "Care: gentle wash, cold"
+    ],
+    "colors": [
+      {
+        "name": "Camel",
+        "hex": "#b58a5a"
+      },
+      {
+        "name": "Bottle green",
+        "hex": "#245a3e"
+      },
+      {
+        "name": "Black",
+        "hex": "#26262b"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "sku": "P-205-CAMEL-S",
+        "color": "Camel",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "P-205-CAMEL-M",
+        "color": "Camel",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "P-205-CAMEL-L",
+        "color": "Camel",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "P-205-CAMEL-XL",
+        "color": "Camel",
+        "size": "XL",
+        "stock": 16
+      },
+      {
+        "sku": "P-205-CAMEL-XXL",
+        "color": "Camel",
+        "size": "XXL",
+        "stock": 13
+      },
+      {
+        "sku": "P-205-GREEN-S",
+        "color": "Bottle green",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "sku": "P-205-GREEN-M",
+        "color": "Bottle green",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "sku": "P-205-GREEN-L",
+        "color": "Bottle green",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "P-205-GREEN-XL",
+        "color": "Bottle green",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "P-205-GREEN-XXL",
+        "color": "Bottle green",
+        "size": "XXL",
+        "stock": 5
+      },
+      {
+        "sku": "P-205-BLACK-S",
+        "color": "Black",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "sku": "P-205-BLACK-M",
+        "color": "Black",
+        "size": "M",
+        "stock": 19
+      },
+      {
+        "sku": "P-205-BLACK-L",
+        "color": "Black",
+        "size": "L",
+        "stock": 21
+      },
+      {
+        "sku": "P-205-BLACK-XL",
+        "color": "Black",
+        "size": "XL",
+        "stock": 20
+      },
+      {
+        "sku": "P-205-BLACK-XXL",
+        "color": "Black",
+        "size": "XXL",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "p-206",
+    "slug": "steel-chronograph-watch",
+    "name": "Steel Chronograph Watch",
+    "category": "men",
+    "art": "watch",
+    "price": 11990,
+    "compareAt": 14990,
+    "rating": 4.2,
+    "reviews": 44,
+    "added": "2026-10-28",
+    "featured": false,
+    "description": "Water-resistant chronograph with a steel case, mineral glass and a stopwatch. Comes in a gift box.",
+    "details": [
+      "Case: 42 mm stainless steel",
+      "Movement: quartz chronograph",
+      "Water resistance: 5 ATM",
+      "Warranty: 1 year"
+    ],
+    "colors": [
+      {
+        "name": "Silver",
+        "hex": "#b7bcc4"
+      },
+      {
+        "name": "Black",
+        "hex": "#26262b"
+      },
+      {
+        "name": "Gold",
+        "hex": "#c9a24a"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-206-SILVER",
+        "color": "Silver",
+        "stock": 12
+      },
+      {
+        "sku": "P-206-BLACK",
+        "color": "Black",
+        "stock": 13
+      },
+      {
+        "sku": "P-206-GOLD",
+        "color": "Gold",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "p-301",
+    "slug": "cotton-bedsheet-set",
+    "name": "Cotton Bedsheet Set",
+    "category": "home",
+    "art": "bedsheet",
+    "price": 4290,
+    "rating": 4.6,
+    "reviews": 251,
+    "added": "2026-09-05",
+    "featured": true,
+    "description": "Percale cotton bedsheet with matching pillow covers. Cool, crisp and soft after every wash.",
+    "details": [
+      "Fabric: 200 thread count percale",
+      "Single: 1 sheet and 1 pillow cover",
+      "Double and King: 1 sheet and 2 pillow covers",
+      "Care: machine wash, warm"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#f2f1ec"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#8fb8de"
+      },
+      {
+        "name": "Sand",
+        "hex": "#d8c3a0"
+      }
+    ],
+    "sizes": [
+      "Single",
+      "Double",
+      "King"
+    ],
+    "variants": [
+      {
+        "sku": "P-301-WHITE-SINGLE",
+        "color": "White",
+        "size": "Single",
+        "stock": 16
+      },
+      {
+        "sku": "P-301-WHITE-DOUBLE",
+        "color": "White",
+        "size": "Double",
+        "price": 5490,
+        "stock": 21
+      },
+      {
+        "sku": "P-301-WHITE-KING",
+        "color": "White",
+        "size": "King",
+        "price": 6490,
+        "stock": 23
+      },
+      {
+        "sku": "P-301-SKY-SINGLE",
+        "color": "Sky blue",
+        "size": "Single",
+        "stock": 13
+      },
+      {
+        "sku": "P-301-SKY-DOUBLE",
+        "color": "Sky blue",
+        "size": "Double",
+        "price": 5490,
+        "stock": 23
+      },
+      {
+        "sku": "P-301-SKY-KING",
+        "color": "Sky blue",
+        "size": "King",
+        "price": 6490,
+        "stock": 5
+      },
+      {
+        "sku": "P-301-SAND-SINGLE",
+        "color": "Sand",
+        "size": "Single",
+        "stock": 21
+      },
+      {
+        "sku": "P-301-SAND-DOUBLE",
+        "color": "Sand",
+        "size": "Double",
+        "price": 5490,
+        "stock": 18
+      },
+      {
+        "sku": "P-301-SAND-KING",
+        "color": "Sand",
+        "size": "King",
+        "price": 6490,
+        "stock": 19
+      }
+    ]
+  },
+  {
+    "id": "p-302",
+    "slug": "ajrak-print-cushion-covers-set-of-2",
+    "name": "Ajrak Print Cushion Covers (Set of 2)",
+    "category": "home",
+    "art": "cushion",
+    "price": 1690,
+    "compareAt": 1990,
+    "rating": 4.5,
+    "reviews": 119,
+    "added": "2026-11-11",
+    "featured": false,
+    "description": "Cotton cushion covers printed with a traditional Sindhi ajrak pattern and finished with a hidden zip.",
+    "details": [
+      "Fabric: cotton canvas",
+      "Size: 16 x 16 in",
+      "Closure: hidden zip",
+      "Inserts not included"
+    ],
+    "colors": [
+      {
+        "name": "Ajrak red",
+        "hex": "#9e2a2b"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#3b4a9a"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-302-RED",
+        "color": "Ajrak red",
+        "stock": 1
+      },
+      {
+        "sku": "P-302-INDIGO",
+        "color": "Indigo",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p-303",
+    "slug": "hand-knotted-wool-rug",
+    "name": "Hand-Knotted Wool Rug",
+    "category": "home",
+    "art": "rug",
+    "price": 24990,
+    "compareAt": 29990,
+    "rating": 4.9,
+    "reviews": 37,
+    "added": "2026-10-02",
+    "featured": true,
+    "description": "Hand-knotted wool rug with a classic geometric medallion. Each piece is made by artisans and is slightly unique.",
+    "details": [
+      "Material: hand-spun wool on cotton base",
+      "Pile height: 8 mm",
+      "Knots: about 120 per square inch",
+      "Care: vacuum often, professional clean"
+    ],
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#7c2335"
+      },
+      {
+        "name": "Navy",
+        "hex": "#22305a"
+      },
+      {
+        "name": "Rust",
+        "hex": "#b4532a"
+      }
+    ],
+    "sizes": [
+      "4 x 6 ft",
+      "5 x 8 ft",
+      "6 x 9 ft"
+    ],
+    "variants": [
+      {
+        "sku": "P-303-MAROON-4X6FT",
+        "color": "Maroon",
+        "size": "4 x 6 ft",
+        "stock": 20
+      },
+      {
+        "sku": "P-303-MAROON-5X8FT",
+        "color": "Maroon",
+        "size": "5 x 8 ft",
+        "price": 37990,
+        "stock": 18
+      },
+      {
+        "sku": "P-303-MAROON-6X9FT",
+        "color": "Maroon",
+        "size": "6 x 9 ft",
+        "price": 45990,
+        "stock": 12
+      },
+      {
+        "sku": "P-303-NAVY-4X6FT",
+        "color": "Navy",
+        "size": "4 x 6 ft",
+        "stock": 15
+      },
+      {
+        "sku": "P-303-NAVY-5X8FT",
+        "color": "Navy",
+        "size": "5 x 8 ft",
+        "price": 37990,
+        "stock": 9
+      },
+      {
+        "sku": "P-303-NAVY-6X9FT",
+        "color": "Navy",
+        "size": "6 x 9 ft",
+        "price": 45990,
+        "stock": 12
+      },
+      {
+        "sku": "P-303-RUST-4X6FT",
+        "color": "Rust",
+        "size": "4 x 6 ft",
+        "stock": 7
+      },
+      {
+        "sku": "P-303-RUST-5X8FT",
+        "color": "Rust",
+        "size": "5 x 8 ft",
+        "price": 37990,
+        "stock": 8
+      },
+      {
+        "sku": "P-303-RUST-6X9FT",
+        "color": "Rust",
+        "size": "6 x 9 ft",
+        "price": 45990,
+        "stock": 20
+      }
+    ]
+  },
+  {
+    "id": "p-304",
+    "slug": "brass-table-lamp",
+    "name": "Brass Table Lamp",
+    "category": "home",
+    "art": "lamp",
+    "price": 6990,
+    "rating": 4.3,
+    "reviews": 29,
+    "added": "2026-12-12",
+    "featured": false,
+    "description": "Brushed brass lamp with a linen drum shade. Gives a warm, soft light for bedside tables and reading corners.",
+    "details": [
+      "Height: 52 cm",
+      "Shade: linen, 30 cm",
+      "Bulb: E27, not included",
+      "Cable: 1.8 m with switch"
+    ],
+    "colors": [
+      {
+        "name": "Gold",
+        "hex": "#c9a24a"
+      },
+      {
+        "name": "Black",
+        "hex": "#26262b"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-304-GOLD",
+        "color": "Gold",
+        "stock": 0
+      },
+      {
+        "sku": "P-304-BLACK",
+        "color": "Black",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p-305",
+    "slug": "multani-blue-pottery-mug",
+    "name": "Multani Blue Pottery Mug",
+    "category": "home",
+    "art": "mug",
+    "price": 990,
+    "compareAt": 1290,
+    "rating": 4.7,
+    "reviews": 164,
+    "added": "2026-08-14",
+    "featured": false,
+    "description": "Hand-painted mug with the cobalt blue floral work Multan is famous for. Glazed and safe for hot drinks.",
+    "details": [
+      "Capacity: 350 ml",
+      "Material: glazed ceramic",
+      "Hand painted, colours may vary slightly",
+      "Hand wash recommended"
+    ],
+    "colors": [
+      {
+        "name": "Pottery blue",
+        "hex": "#2a64a8"
+      },
+      {
+        "name": "Teal",
+        "hex": "#1f7a7a"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-305-BLUE",
+        "color": "Pottery blue",
+        "stock": 22
+      },
+      {
+        "sku": "P-305-TEAL",
+        "color": "Teal",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p-306",
+    "slug": "embroidered-velvet-cushion",
+    "name": "Embroidered Velvet Cushion",
+    "category": "home",
+    "art": "cushion",
+    "price": 2290,
+    "rating": 4.4,
+    "reviews": 47,
+    "added": "2026-11-25",
+    "featured": false,
+    "description": "Plush velvet cushion cover with gold thread embroidery. Adds a festive touch to any sofa.",
+    "details": [
+      "Fabric: velvet",
+      "Size: 18 x 18 in",
+      "Embroidery: gold thread",
+      "Inserts not included"
+    ],
+    "colors": [
+      {
+        "name": "Bottle green",
+        "hex": "#245a3e"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7c2335"
+      },
+      {
+        "name": "Navy",
+        "hex": "#22305a"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-306-GREEN",
+        "color": "Bottle green",
+        "stock": 2
+      },
+      {
+        "sku": "P-306-MAROON",
+        "color": "Maroon",
+        "stock": 0
+      },
+      {
+        "sku": "P-306-NAVY",
+        "color": "Navy",
+        "stock": 21
+      }
+    ]
+  },
+  {
+    "id": "p-401",
+    "slug": "slim-leather-wallet",
+    "name": "Slim Leather Wallet",
+    "category": "accessories",
+    "art": "wallet",
+    "price": 2490,
+    "compareAt": 2990,
+    "rating": 4.5,
+    "reviews": 233,
+    "added": "2026-09-27",
+    "featured": true,
+    "description": "Bifold wallet with six card slots, a note pocket and RFID-blocking lining. Slim enough for a front pocket.",
+    "details": [
+      "Material: genuine leather",
+      "Slots: 6 cards, 2 note pockets",
+      "RFID-blocking lining",
+      "Size: 11 x 9 cm"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#6b4428"
+      },
+      {
+        "name": "Black",
+        "hex": "#26262b"
+      },
+      {
+        "name": "Camel",
+        "hex": "#b58a5a"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-401-BROWN",
+        "color": "Brown",
+        "stock": 1
+      },
+      {
+        "sku": "P-401-BLACK",
+        "color": "Black",
+        "stock": 17
+      },
+      {
+        "sku": "P-401-CAMEL",
+        "color": "Camel",
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "p-402",
+    "slug": "ladies-gold-tone-watch",
+    "name": "Ladies Gold-Tone Watch",
+    "category": "accessories",
+    "art": "watch",
+    "price": 8990,
+    "rating": 4.4,
+    "reviews": 58,
+    "added": "2026-11-19",
+    "featured": false,
+    "description": "Slim watch with a mother-of-pearl dial and an adjustable mesh strap. Gift-boxed.",
+    "details": [
+      "Case: 32 mm alloy",
+      "Strap: stainless steel mesh",
+      "Movement: quartz",
+      "Warranty: 1 year"
+    ],
+    "colors": [
+      {
+        "name": "Gold",
+        "hex": "#c9a24a"
+      },
+      {
+        "name": "Silver",
+        "hex": "#b7bcc4"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-402-GOLD",
+        "color": "Gold",
+        "stock": 4
+      },
+      {
+        "sku": "P-402-SILVER",
+        "color": "Silver",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "id": "p-403",
+    "slug": "canvas-weekender-bag",
+    "name": "Canvas Weekender Bag",
+    "category": "accessories",
+    "art": "handbag",
+    "price": 5490,
+    "compareAt": 6990,
+    "rating": 4.6,
+    "reviews": 81,
+    "added": "2026-10-20",
+    "featured": false,
+    "description": "Roomy canvas weekender with leather trims, a shoe pocket and a padded shoulder strap.",
+    "details": [
+      "Material: waxed canvas, leather trim",
+      "Size: 50 x 28 x 25 cm",
+      "Capacity: about 35 litres",
+      "Fits cabin size rules on most airlines"
+    ],
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#7a7a3a"
+      },
+      {
+        "name": "Navy",
+        "hex": "#22305a"
+      },
+      {
+        "name": "Sand",
+        "hex": "#d8c3a0"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-403-OLIVE",
+        "color": "Olive",
+        "stock": 6
+      },
+      {
+        "sku": "P-403-NAVY",
+        "color": "Navy",
+        "stock": 18
+      },
+      {
+        "sku": "P-403-SAND",
+        "color": "Sand",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "id": "p-404",
+    "slug": "embroidered-clutch",
+    "name": "Embroidered Clutch",
+    "category": "accessories",
+    "art": "wallet",
+    "price": 3490,
+    "compareAt": 4290,
+    "rating": 4.3,
+    "reviews": 39,
+    "added": "2026-12-14",
+    "featured": false,
+    "description": "Evening clutch with dense tilla embroidery and a detachable chain. Fits a phone, cards and keys.",
+    "details": [
+      "Material: velvet with tilla work",
+      "Size: 22 x 12 cm",
+      "Chain: detachable, 110 cm",
+      "Closure: magnetic flap"
+    ],
+    "colors": [
+      {
+        "name": "Gold",
+        "hex": "#c9a24a"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7c2335"
+      },
+      {
+        "name": "Black",
+        "hex": "#26262b"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-404-GOLD",
+        "color": "Gold",
+        "stock": 19
+      },
+      {
+        "sku": "P-404-MAROON",
+        "color": "Maroon",
+        "stock": 18
+      },
+      {
+        "sku": "P-404-BLACK",
+        "color": "Black",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p-405",
+    "slug": "polarised-sunglasses",
+    "name": "Polarised Sunglasses",
+    "category": "accessories",
+    "art": "sunglasses",
+    "price": 2990,
+    "rating": 4.1,
+    "reviews": 66,
+    "added": "2026-07-08",
+    "featured": false,
+    "description": "Classic square frames with polarised UV400 lenses that cut glare on bright days.",
+    "details": [
+      "Lenses: polarised, UV400",
+      "Frame: acetate",
+      "Includes: hard case and cloth",
+      "Fits: medium faces"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#26262b"
+      },
+      {
+        "name": "Brown",
+        "hex": "#6b4428"
+      },
+      {
+        "name": "Gold",
+        "hex": "#c9a24a"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-405-BLACK",
+        "color": "Black",
+        "stock": 0
+      },
+      {
+        "sku": "P-405-BROWN",
+        "color": "Brown",
+        "stock": 8
+      },
+      {
+        "sku": "P-405-GOLD",
+        "color": "Gold",
+        "stock": 9
+      }
+    ]
+  },
+  {
+    "id": "p-406",
+    "slug": "woollen-muffler",
+    "name": "Woollen Muffler",
+    "category": "accessories",
+    "art": "shawl",
+    "price": 1490,
+    "compareAt": 1890,
+    "rating": 4.5,
+    "reviews": 102,
+    "added": "2026-12-03",
+    "featured": false,
+    "description": "Soft woollen muffler with tasselled ends. Light enough to keep in a bag all winter.",
+    "details": [
+      "Fabric: wool blend",
+      "Size: 180 x 30 cm",
+      "Care: hand wash, cold",
+      "Unisex"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#45474f"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7c2335"
+      },
+      {
+        "name": "Camel",
+        "hex": "#b58a5a"
+      },
+      {
+        "name": "Navy",
+        "hex": "#22305a"
+      }
+    ],
+    "sizes": [],
+    "variants": [
+      {
+        "sku": "P-406-CHARCOAL",
+        "color": "Charcoal",
+        "stock": 2
+      },
+      {
+        "sku": "P-406-MAROON",
+        "color": "Maroon",
+        "stock": 20
+      },
+      {
+        "sku": "P-406-CAMEL",
+        "color": "Camel",
+        "stock": 3
+      },
+      {
+        "sku": "P-406-NAVY",
+        "color": "Navy",
+        "stock": 0
+      }
+    ]
+  }
+]

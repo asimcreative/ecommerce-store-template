@@ -1,0 +1,894 @@
+{
+  "provinces": [
+    {
+      "code": "PB",
+      "name": "Punjab"
+    },
+    {
+      "code": "SD",
+      "name": "Sindh"
+    },
+    {
+      "code": "KP",
+      "name": "Khyber Pakhtunkhwa"
+    },
+    {
+      "code": "BA",
+      "name": "Balochistan"
+    },
+    {
+      "code": "IS",
+      "name": "Islamabad Capital Territory"
+    },
+    {
+      "code": "GB",
+      "name": "Gilgit-Baltistan"
+    },
+    {
+      "code": "JK",
+      "name": "Azad Jammu and Kashmir"
+    }
+  ],
+  "cities": [
+    {
+      "name": "Abbottabad",
+      "province": "KP",
+      "zone": "major"
+    },
+    {
+      "name": "Ahmedpur East",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Aliabad",
+      "province": "GB",
+      "zone": "other"
+    },
+    {
+      "name": "Arifwala",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Athmuqam",
+      "province": "JK",
+      "zone": "other"
+    },
+    {
+      "name": "Attock",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Badin",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Bagh",
+      "province": "JK",
+      "zone": "other"
+    },
+    {
+      "name": "Bahawalnagar",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Bahawalpur",
+      "province": "PB",
+      "zone": "major"
+    },
+    {
+      "name": "Bannu",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Batkhela",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Battagram",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Bhakkar",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Bhalwal",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Bhimber",
+      "province": "JK",
+      "zone": "other"
+    },
+    {
+      "name": "Burewala",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Chakwal",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Chaman",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Charsadda",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Chichawatni",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Chilas",
+      "province": "GB",
+      "zone": "other"
+    },
+    {
+      "name": "Chiniot",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Chishtian",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Chitral",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Dadu",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Dadyal",
+      "province": "JK",
+      "zone": "other"
+    },
+    {
+      "name": "Daharki",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Dalbandin",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Daska",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Dera Bugti",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Dera Ghazi Khan",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Dera Ismail Khan",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Dera Murad Jamali",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Dipalpur",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Dir",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Faisalabad",
+      "province": "PB",
+      "zone": "major"
+    },
+    {
+      "name": "Gahkuch",
+      "province": "GB",
+      "zone": "other"
+    },
+    {
+      "name": "Ghotki",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Gilgit",
+      "province": "GB",
+      "zone": "other"
+    },
+    {
+      "name": "Gojra",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Gujar Khan",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Gujranwala",
+      "province": "PB",
+      "zone": "major"
+    },
+    {
+      "name": "Gujrat",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Gwadar",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Hafizabad",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Hala",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Hangu",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Haripur",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Hasan Abdal",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Hasilpur",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Hattian Bala",
+      "province": "JK",
+      "zone": "other"
+    },
+    {
+      "name": "Hub",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Hyderabad",
+      "province": "SD",
+      "zone": "major"
+    },
+    {
+      "name": "Islamabad",
+      "province": "IS",
+      "zone": "metro"
+    },
+    {
+      "name": "Jacobabad",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Jampur",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Jamrud",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Jamshoro",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Jaranwala",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Jhang",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Jhelum",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Jiwani",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Kalat",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Kamalia",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Kamoke",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Kandhkot",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Karachi",
+      "province": "SD",
+      "zone": "metro"
+    },
+    {
+      "name": "Karak",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Karimabad",
+      "province": "GB",
+      "zone": "other"
+    },
+    {
+      "name": "Kashmore",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Kasur",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Khairpur",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Khanewal",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Khanpur",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Khaplu",
+      "province": "GB",
+      "zone": "other"
+    },
+    {
+      "name": "Khar",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Kharan",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Kharian",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Khushab",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Khuzdar",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Kohat",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Kot Addu",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Kotli",
+      "province": "JK",
+      "zone": "other"
+    },
+    {
+      "name": "Kotri",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Lahore",
+      "province": "PB",
+      "zone": "metro"
+    },
+    {
+      "name": "Lakki Marwat",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Lala Musa",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Landi Kotal",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Larkana",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Layyah",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Lodhran",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Loralai",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Mandi Bahauddin",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Mansehra",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Mardan",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Mastung",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Matiari",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Mehar",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Mian Channu",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Mianwali",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Mingora",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Miramshah",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Mirpur",
+      "province": "JK",
+      "zone": "other"
+    },
+    {
+      "name": "Mirpur Khas",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Mithi",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Moro",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Multan",
+      "province": "PB",
+      "zone": "major"
+    },
+    {
+      "name": "Muridke",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Murree",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Muzaffarabad",
+      "province": "JK",
+      "zone": "other"
+    },
+    {
+      "name": "Muzaffargarh",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Nankana Sahib",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Narowal",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Naushahro Feroze",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Nawabshah",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Nowshera",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Nushki",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Okara",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Ormara",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Pakpattan",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Pallandri",
+      "province": "JK",
+      "zone": "other"
+    },
+    {
+      "name": "Panjgur",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Pano Aqil",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Parachinar",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Pasni",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Pattoki",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Peshawar",
+      "province": "KP",
+      "zone": "major"
+    },
+    {
+      "name": "Pishin",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Qambar",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Quetta",
+      "province": "BA",
+      "zone": "major"
+    },
+    {
+      "name": "Rahim Yar Khan",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Rajanpur",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Rawalakot",
+      "province": "JK",
+      "zone": "other"
+    },
+    {
+      "name": "Rawalpindi",
+      "province": "PB",
+      "zone": "metro"
+    },
+    {
+      "name": "Rohri",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Sadiqabad",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Sahiwal",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Saidu Sharif",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Sanghar",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Sargodha",
+      "province": "PB",
+      "zone": "major"
+    },
+    {
+      "name": "Sehwan",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Shahdadkot",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Shakargarh",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Sheikhupura",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Shigar",
+      "province": "GB",
+      "zone": "other"
+    },
+    {
+      "name": "Shikarpur",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Shujabad",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Sialkot",
+      "province": "PB",
+      "zone": "major"
+    },
+    {
+      "name": "Sibi",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Skardu",
+      "province": "GB",
+      "zone": "other"
+    },
+    {
+      "name": "Sukkur",
+      "province": "SD",
+      "zone": "major"
+    },
+    {
+      "name": "Swabi",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Talagang",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Tando Adam",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Tando Allahyar",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Tando Muhammad Khan",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Tank",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Taunsa",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Taxila",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Thatta",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Timergara",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Toba Tek Singh",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Turbat",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Umerkot",
+      "province": "SD",
+      "zone": "other"
+    },
+    {
+      "name": "Usta Muhammad",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Vehari",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Wah Cantonment",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Wana",
+      "province": "KP",
+      "zone": "other"
+    },
+    {
+      "name": "Wazirabad",
+      "province": "PB",
+      "zone": "other"
+    },
+    {
+      "name": "Zhob",
+      "province": "BA",
+      "zone": "other"
+    },
+    {
+      "name": "Ziarat",
+      "province": "BA",
+      "zone": "other"
+    }
+  ]
+}

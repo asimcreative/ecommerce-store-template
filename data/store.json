@@ -1,0 +1,35 @@
+{
+  "name": "Sitara Store",
+  "tagline": "Everyday clothing, home and accessories, delivered across Pakistan",
+  "currency": "PKR",
+  "currencySymbol": "Rs",
+  "phone": "0300 0000000",
+  "email": "orders@example.com",
+  "whatsapp": "923000000000",
+  "shipping": {
+    "freeOver": 5000,
+    "zones": {
+      "metro": { "label": "Karachi, Lahore, Islamabad and Rawalpindi", "fee": 150, "days": "1-2" },
+      "major": { "label": "Other major cities", "fee": 200, "days": "2-3" },
+      "other": { "label": "Rest of Pakistan", "fee": 250, "days": "3-5" }
+    },
+    "defaultFee": 250
+  },
+  "payments": [
+    { "id": "cod", "label": "Cash on delivery", "note": "Pay in cash when the rider hands over your parcel.", "fee": 50, "maxOrder": 50000 },
+    { "id": "bank", "label": "Bank transfer", "note": "Transfer to our account and share the receipt on WhatsApp. Account details are shown after you place the order.", "fee": 0 },
+    { "id": "wallet", "label": "Mobile wallet", "note": "Pay from JazzCash or Easypaisa. We send a payment request to your mobile number.", "fee": 0 }
+  ],
+  "bank": {
+    "title": "Sitara Store (demo)",
+    "bank": "Example Bank Limited",
+    "iban": "PK00 EXMP 0000 0000 0000 0000"
+  },
+  "coupons": [
+    { "code": "WELCOME10", "type": "percent", "value": 10, "maxDiscount": 1000, "label": "10% off your first order (up to Rs 1,000)" },
+    { "code": "SAVE500", "type": "fixed", "value": 500, "minSubtotal": 4000, "label": "Rs 500 off orders over Rs 4,000" },
+    { "code": "FREESHIP", "type": "shipping", "label": "Free delivery anywhere in Pakistan" }
+  ],
+  "maxQtyPerLine": 10,
+  "returnsDays": 7
+}

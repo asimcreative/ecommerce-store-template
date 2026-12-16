@@ -1,0 +1,30 @@
+[
+  {
+    "id": "women",
+    "name": "Women",
+    "tagline": "Lawn suits, kurtis, shawls and khussas",
+    "description": "Stitched lawn suits, everyday kurtis, dupattas, shawls, handmade khussas and leather bags for every season.",
+    "accent": "#d46a8c"
+  },
+  {
+    "id": "men",
+    "name": "Men",
+    "tagline": "Kurtas, waistcoats and Peshawari chappals",
+    "description": "Cotton kurtas, wash and wear shalwar kameez, winter karandi, tailored waistcoats and hand-stitched Peshawari chappals.",
+    "accent": "#3b4a9a"
+  },
+  {
+    "id": "home",
+    "name": "Home",
+    "tagline": "Bedsheets, rugs, cushions and blue pottery",
+    "description": "Percale bedsheets, hand-knotted rugs, ajrak and velvet cushions, brass lamps and Multani blue pottery.",
+    "accent": "#1f7a7a"
+  },
+  {
+    "id": "accessories",
+    "name": "Accessories",
+    "tagline": "Watches, wallets, bags and more",
+    "description": "Leather wallets, evening clutches, watches, weekender bags, sunglasses and woollen mufflers.",
+    "accent": "#b4532a"
+  }
+]
