@@ -84,6 +84,8 @@ body {
 
 main { flex: 1; }
 
+[hidden] { display: none !important; }
+
 img, svg { max-width: 100%; }
 
 h1, h2, h3 { line-height: 1.2; margin: 0 0 0.5em; }
@@ -783,9 +785,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (min-width: 600px) { .cart-line { grid-template-columns: 110px minmax(0, 1fr) auto; } }
 .cart-line .thumb { display: block; border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 5; background: var(--surface-2); }
 .cart-line .thumb .art { display: block; width: 100%; height: 100%; }
-.cart-line h2 { font: 600 1rem/1.3 var(--font-sans); margin: 0 0 4px; }
-.cart-line h2 a { color: var(--text); text-decoration: none; }
-.cart-line h2 a:hover { text-decoration: underline; }
+.cart-line h3 { font: 600 1rem/1.3 var(--font-sans); margin: 0 0 4px; }
+.cart-line h3 a { color: var(--text); text-decoration: none; }
+.cart-line h3 a:hover { text-decoration: underline; }
 .cart-line .variant { color: var(--muted); font-size: 0.9rem; margin: 0 0 6px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .cart-line .variant .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--swatch); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.2); }
 .cart-line .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 8px; }
