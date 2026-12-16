@@ -1,0 +1,38 @@
+{
+  "name": "ecommerce-store-template",
+  "version": "1.0.0",
+  "description": "A free multi-page ecommerce store template in plain HTML, CSS and vanilla JavaScript: home, category filters and sorting, product page with variants and gallery, localStorage cart, checkout with cash on delivery and Pakistani cities, order success and 404. PKR prices, light and dark themes, no frameworks.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "validate": "html-validate \"*.html\"",
+    "test": "npm run validate && node --test"
+  },
+  "keywords": [
+    "ecommerce-template",
+    "online-store",
+    "html-css-javascript",
+    "shopping-cart",
+    "checkout",
+    "cash-on-delivery",
+    "pakistan",
+    "no-framework"
+  ],
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "license": "MIT",
+  "homepage": "https://asimcreative.github.io/ecommerce-store-template/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asimcreative/ecommerce-store-template.git"
+  },
+  "bugs": {
+    "url": "https://github.com/asimcreative/ecommerce-store-template/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "html-validate": "^11.29.0"
+  }
+}
