@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product · Sitara Store</title>
+  <meta name="description" content="Product details with a colour and size picker, image gallery, stock levels, delivery times and related products.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0f5c4d">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/store.css">
+  <script src="assets/js/theme-init.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
+  <script type="module" src="assets/js/pages/product.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement"><p>Free delivery on orders over Rs 5,000 &middot; Cash on delivery all over Pakistan</p></div>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html"><img src="assets/img/favicon.svg" alt="" width="34" height="34"><span>Sitara Store</span></a>
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="category.html?c=women">Women</a></li>
+          <li><a href="category.html?c=men">Men</a></li>
+          <li><a href="category.html?c=home">Home</a></li>
+          <li><a href="category.html?c=accessories">Accessories</a></li>
+          <li><a href="category.html?sale=1">Sale</a></li>
+        </ul>
+      </nav>
+      <search class="header-search">
+        <form action="category.html" method="get">
+          <label class="visually-hidden" for="search-desktop">Search products</label>
+          <input id="search-desktop" type="search" name="q" placeholder="Search kurtas, shawls, rugs..." autocomplete="off" enterkeyhint="search">
+          <button type="submit" class="search-submit" aria-label="Search"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-search"></use></svg></button>
+        </form>
+      </search>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-action="toggle-theme" aria-label="Switch theme"><svg class="icon theme-icon-sun" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-sun"></use></svg><svg class="icon theme-icon-moon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg></button>
+        <a class="icon-btn cart-link" href="cart.html" aria-label="Cart"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-bag"></use></svg><span class="cart-count" hidden>0</span></a>
+        <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="mobile-panel" aria-label="Open menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <div class="container mobile-panel" id="mobile-panel" hidden>
+      <search class="header-search">
+        <form action="category.html" method="get">
+          <label class="visually-hidden" for="search-mobile">Search products</label>
+          <input id="search-mobile" type="search" name="q" placeholder="Search kurtas, shawls, rugs..." autocomplete="off" enterkeyhint="search">
+          <button type="submit" class="search-submit" aria-label="Search"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-search"></use></svg></button>
+        </form>
+      </search>
+      <nav aria-label="Mobile">
+        <ul>
+          <li><a href="category.html?c=women">Women</a></li>
+          <li><a href="category.html?c=men">Men</a></li>
+          <li><a href="category.html?c=home">Home</a></li>
+          <li><a href="category.html?c=accessories">Accessories</a></li>
+          <li><a href="category.html?sale=1">Sale</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li><a id="crumb-category" href="category.html">Shop</a></li>
+          <li><span id="crumb-current" aria-current="page">Product</span></li>
+        </ol>
+      </nav>
+
+      <div class="product-layout" id="product">
+        <div class="gallery" aria-label="Product images" role="group">
+          <figure class="gallery-main">
+            <div id="gallery-stage" class="skeleton"></div>
+            <button type="button" class="icon-btn gallery-nav prev" data-step="-1" aria-label="Previous image"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-chevron-left"></use></svg></button>
+            <button type="button" class="icon-btn gallery-nav next" data-step="1" aria-label="Next image"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-chevron-right"></use></svg></button>
+            <figcaption id="gallery-caption">Front view</figcaption>
+          </figure>
+          <ul class="thumbs" id="thumbs" aria-label="Choose an image"></ul>
+        </div>
+
+        <div class="product-info">
+          <h1 id="product-name">Loading product...</h1>
+          <div id="product-rating"></div>
+          <div id="product-price"></div>
+          <p class="tax-note">Prices include sales tax. Delivery is worked out at checkout.</p>
+
+          <form id="buy-form" novalidate>
+            <fieldset class="variant-group" id="color-group">
+              <legend>Colour: <span class="value" id="color-value"></span></legend>
+              <div class="color-options" id="color-choices"></div>
+            </fieldset>
+            <fieldset class="variant-group" id="size-group">
+              <legend>Size: <span class="value" id="size-value"></span></legend>
+              <div class="size-options" id="size-choices"></div>
+            </fieldset>
+            <p class="stock-line" id="stock-line" role="status"><span class="dot"></span><span id="stock-text"></span></p>
+            <div class="buy-row">
+              <div class="qty" role="group" aria-label="Quantity">
+                <button type="button" data-qty="-1" aria-label="Decrease quantity"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-minus"></use></svg></button>
+                <input id="qty" name="qty" type="number" inputmode="numeric" min="1" max="10" value="1" aria-label="Quantity">
+                <button type="button" data-qty="1" aria-label="Increase quantity"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-plus"></use></svg></button>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg" id="add-to-cart"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-bag"></use></svg>Add to cart</button>
+            </div>
+          </form>
+
+          <ul class="assurances">
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-truck"></use></svg><div><strong>Delivery in 1-5 working days</strong><span>Free on orders over Rs 5,000. Fees by city are shown at checkout.</span></div></li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-cash"></use></svg><div><strong>Cash on delivery</strong><span>Pay the rider in cash, or use bank transfer or a mobile wallet.</span></div></li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-refresh"></use></svg><div><strong>7 day exchanges</strong><span>Unworn items with tags can be exchanged or returned.</span></div></li>
+          </ul>
+
+          <div class="accordion">
+            <details open>
+              <summary>Description <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-chevron-down"></use></svg></summary>
+              <div class="content" id="product-description"></div>
+            </details>
+            <details>
+              <summary>Details and care <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-chevron-down"></use></svg></summary>
+              <div class="content"><ul id="product-details"></ul></div>
+            </details>
+            <details>
+              <summary>Delivery and returns <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-chevron-down"></use></svg></summary>
+              <div class="content">
+                <p>Karachi, Lahore, Islamabad and Rawalpindi: 1-2 working days (Rs 150). Other major cities: 2-3 working days (Rs 200). Rest of Pakistan: 3-5 working days (Rs 250). Free over Rs 5,000.</p>
+                <p class="mt-0">Exchanges and returns are accepted within 7 days of delivery for unworn items with tags.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <section class="section" aria-labelledby="related-title" id="related-section">
+        <div class="section-head">
+          <h2 id="related-title">You may also like</h2>
+        </div>
+        <ul class="product-grid cols-4" id="related-grid"></ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/img/favicon.svg" alt="" width="34" height="34"><span>Sitara Store</span></a>
+        <p>Everyday clothing, home and accessories, delivered across Pakistan.</p>
+        <ul class="pay-marks" aria-label="Ways to pay">
+          <li>Cash on delivery</li>
+          <li>Bank transfer</li>
+          <li>JazzCash</li>
+          <li>Easypaisa</li>
+        </ul>
+      </div>
+      <nav aria-labelledby="footer-shop">
+        <h2 id="footer-shop">Shop</h2>
+        <ul>
+          <li><a href="category.html">All products</a></li>
+          <li><a href="category.html?c=women">Women</a></li>
+          <li><a href="category.html?c=men">Men</a></li>
+          <li><a href="category.html?c=home">Home</a></li>
+          <li><a href="category.html?c=accessories">Accessories</a></li>
+          <li><a href="category.html?sale=1">Sale</a></li>
+          <li><a href="category.html?sort=newest">New arrivals</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Help</h2>
+        <ul class="footer-contact">
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-truck"></use></svg>Delivery in 1-5 working days</li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-cash"></use></svg>Cash on delivery up to Rs 50,000</li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-refresh"></use></svg>7 day exchanges and returns</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul class="footer-contact">
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-phone"></use></svg>0300 0000000</li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-mail"></use></svg><a href="mailto:orders@example.com">orders@example.com</a></li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-pin"></use></svg>Karachi, Pakistan</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Sitara Store. A demo store: no real orders are taken.</p>
+      <p>Built by <a href="https://www.asimsaleem.dev">Asim Saleem</a> &middot; <a href="https://github.com/asimcreative/ecommerce-store-template">Source on GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>
