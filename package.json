@@ -30,7 +30,7 @@
     "url": "https://github.com/asimcreative/ecommerce-store-template/issues"
   },
   "engines": {
-    "node": ">=18"
+    "node": "^22.22.0 || >=24.8.0"
   },
   "devDependencies": {
     "html-validate": "^11.29.0"
