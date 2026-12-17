@@ -5,7 +5,7 @@ A free, multi-page **ecommerce store template in plain HTML, CSS and vanilla Jav
 [![License: MIT](https://img.shields.io/badge/license-MIT-0f5c4d.svg)](LICENSE)
 ![No dependencies](https://img.shields.io/badge/runtime%20dependencies-0-1c6e40.svg)
 ![HTML CSS JS](https://img.shields.io/badge/stack-HTML%20%2B%20CSS%20%2B%20JS-b8731a.svg)
-![Tests](https://img.shields.io/badge/tests-node%20--test-5d564d.svg)
+[![CI](https://github.com/asimcreative/ecommerce-store-template/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/ecommerce-store-template/actions/workflows/ci.yml)
 
 **Live demo:** <https://asimcreative.github.io/ecommerce-store-template/>
 
@@ -43,7 +43,7 @@ cd ecommerce-store-template
 npm start
 ```
 
-Then open <http://127.0.0.1:8080/>. `npm start` runs a tiny static server (`scripts/serve.mjs`, Node 18+, no dependencies) that also serves `404.html` for unknown paths, like GitHub Pages does.
+Then open <http://127.0.0.1:8080/>. `npm start` runs a tiny static server (`scripts/serve.mjs`, no dependencies) that also serves `404.html` for unknown paths, like GitHub Pages does.
 
 Any static server works: `python -m http.server 8080`, the VS Code Live Server extension, nginx, Apache and so on. Opening the files straight from disk (`file://`) will not load the data, because browsers block ES modules and `fetch()` there. The page shows a message explaining this.
 
