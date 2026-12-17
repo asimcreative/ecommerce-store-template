@@ -131,6 +131,10 @@ test('absolute links only point to the author site, the repository, the demo and
     /^https:\/\/github\.com\/asimcreative\/ecommerce-store-template\/?$/,
     /^https:\/\/asimcreative\.github\.io\/ecommerce-store-template\//,
     /^https:\/\/wa\.me\/923000000000$/,
+    /^https:\/\/schema\.org$/,
+    /^https:\/\/github\.com\/asimcreative$/,
+    /^https:\/\/www\.linkedin\.com\/in\/asimcreative$/,
+    /^https:\/\/opensource\.org\/licenses\/MIT$/,
     /^http:\/\/www\.w3\.org\/2000\/svg/,
   ];
   for (const file of htmlFiles) {

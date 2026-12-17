@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sitara Store: free HTML ecommerce store template</title>
+  <title>Free HTML Ecommerce Store Template: Sitara Store</title>
   <meta name="description" content="Free ecommerce store template in HTML, CSS and JavaScript: product filters, variants, a localStorage cart and cash on delivery checkout for Pakistan.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#0f5c4d">
@@ -11,7 +11,7 @@
   <meta name="author" content="Muhammad Asim Saleem">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sitara Store">
-  <meta property="og:title" content="Sitara Store: free HTML ecommerce store template">
+  <meta property="og:title" content="Free HTML Ecommerce Store Template: Sitara Store">
   <meta property="og:description" content="Multi-page online store template in plain HTML, CSS and JavaScript with filters, product variants, a localStorage cart and a cash on delivery checkout for Pakistan.">
   <meta property="og:url" content="https://asimcreative.github.io/ecommerce-store-template/">
   <meta property="og:image" content="https://asimcreative.github.io/ecommerce-store-template/assets/img/og-image.png">
@@ -19,6 +19,86 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Sitara Store home page with a hero banner, product art and category tiles">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "Sitara Store ecommerce store template",
+        "alternateName": "ecommerce-store-template",
+        "url": "https://asimcreative.github.io/ecommerce-store-template/",
+        "description": "Free, open-source multi-page ecommerce store template in plain HTML, CSS and vanilla JavaScript with category filters, product variants, a localStorage cart and a cash on delivery checkout for Pakistan.",
+        "codeRepository": "https://github.com/asimcreative/ecommerce-store-template",
+        "programmingLanguage": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "runtimePlatform": "Web browser",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (web browser)",
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "image": "https://asimcreative.github.io/ecommerce-store-template/assets/img/og-image.png",
+        "author": {
+          "@type": "Person",
+          "name": "Muhammad Asim Saleem",
+          "url": "https://www.asimsaleem.dev",
+          "sameAs": [
+            "https://github.com/asimcreative",
+            "https://www.linkedin.com/in/asimcreative"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the Sitara Store template free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It is open source under the MIT licence, so you can use it for personal and client stores. Keep the licence notice in the source; the footer credit can be removed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can this store take real orders and payments?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not on its own. It is a front-end template: orders are saved in your browser to show the full flow. Connect the checkout to your own backend, such as Laravel, WooCommerce or a serverless function, to take real orders."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use it with Laravel, WordPress or Shopify?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Copy the HTML into Blade views, a WordPress theme or Liquid templates and feed the same data shape from your backend. The CSS and the pure modules in assets/js/lib do not depend on how the data arrives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I change the currency from PKR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Change formatPKR() in assets/js/lib/money.js and the prices in the data folder. Amounts are whole numbers; for currencies with cents, store amounts in cents and divide when formatting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it need a framework or a build step?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It is plain HTML, CSS and vanilla JavaScript modules with no runtime dependencies. Any static server works, including GitHub Pages."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/store.css">
   <script src="assets/js/theme-init.js"></script>
@@ -153,6 +233,17 @@
           <button class="btn btn-primary" type="submit">Subscribe</button>
         </form>
         <p id="newsletter-msg" class="coupon-msg" role="status"></p>
+      </section>
+      <section class="section about-template" aria-labelledby="about-title">
+        <h2 id="about-title">About this template</h2>
+        <p class="muted">Sitara Store is a free, open-source ecommerce store template by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>, written in plain HTML, CSS and vanilla JavaScript. It has a home page, a category page with filters and sorting, product pages with colour and size variants, a cart saved in <code>localStorage</code>, a checkout with cash on delivery and 170+ Pakistani cities, and an order success page. The products and orders on this demo are not real. <a href="https://github.com/asimcreative/ecommerce-store-template">Get the code on GitHub</a>.</p>
+        <div class="faq-grid">
+          <div class="faq-item"><h3>Is the Sitara Store template free?</h3><p>Yes. It is open source under the MIT licence, so you can use it for personal and client stores. Keep the licence notice in the source; the footer credit can be removed.</p></div>
+          <div class="faq-item"><h3>Can this store take real orders and payments?</h3><p>Not on its own. It is a front-end template: orders are saved in your browser to show the full flow. Connect the checkout to your own backend, such as Laravel, WooCommerce or a serverless function, to take real orders.</p></div>
+          <div class="faq-item"><h3>Can I use it with Laravel, WordPress or Shopify?</h3><p>Yes. Copy the HTML into Blade views, a WordPress theme or Liquid templates and feed the same data shape from your backend. The CSS and the pure modules in <code>assets/js/lib</code> do not depend on how the data arrives.</p></div>
+          <div class="faq-item"><h3>How do I change the currency from PKR?</h3><p>Change <code>formatPKR()</code> in <code>assets/js/lib/money.js</code> and the prices in the data folder. Amounts are whole numbers; for currencies with cents, store amounts in cents and divide when formatting.</p></div>
+          <div class="faq-item"><h3>Does it need a framework or a build step?</h3><p>No. It is plain HTML, CSS and vanilla JavaScript modules with no runtime dependencies. Any static server works, including GitHub Pages.</p></div>
+        </div>
       </section>
     </div>
   </main>
