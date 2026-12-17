@@ -179,23 +179,17 @@ npm test
 
 ## FAQ
 
-**Is this a real shop? Can it take payments?**
-It is a front-end template. Orders are saved in the browser to show the full flow. Connect the checkout to your own backend or platform to take real orders (see "Connect a real backend").
+**Is this a real shop? Can it take payments?** It is a front-end template. Orders are saved in the browser to show the full flow. Connect the checkout to your own backend or platform to take real orders (see "Connect a real backend").
 
-**Can I use it with Laravel, WordPress or Shopify?**
-Yes. Copy the HTML into Blade views, a WordPress theme or Liquid templates and feed the same data shape from your backend. The CSS and the pure modules in `assets/js/lib/` do not depend on how the data arrives.
+**Can I use it with Laravel, WordPress or Shopify?** Yes. Copy the HTML into Blade views, a WordPress theme or Liquid templates and feed the same data shape from your backend. The CSS and the pure modules in `assets/js/lib/` do not depend on how the data arrives.
 
-**How do I change the currency?**
-Change `formatPKR()` in `assets/js/lib/money.js` (for example the `Rs` symbol) and the prices in `data/`. All amounts are whole numbers, which suits rupees; for currencies with cents, store amounts in cents and divide when formatting.
+**How do I change the currency?** Change `formatPKR()` in `assets/js/lib/money.js` (for example the `Rs` symbol) and the prices in `data/`. All amounts are whole numbers, which suits rupees; for currencies with cents, store amounts in cents and divide when formatting.
 
-**Why is cash on delivery not available for my order?**
-The demo limits COD to Rs 50,000 (`maxOrder` in `data/store.json`), which is common for couriers in Pakistan. Raise or remove the limit there.
+**Why is cash on delivery not available for my order?** The demo limits COD to Rs 50,000 (`maxOrder` in `data/store.json`), which is common for couriers in Pakistan. Raise or remove the limit there.
 
-**Why do products have drawings instead of photos?**
-So the template ships with no stock photos and no image requests. Replace the `productArt()` calls (in `assets/js/ui.js` and the page modules) with `<img>` tags for your own photos.
+**Why do products have drawings instead of photos?** So the template ships with no stock photos and no image requests. Replace the `productArt()` calls (in `assets/js/ui.js` and the page modules) with `<img>` tags for your own photos.
 
-**Does it work without JavaScript?**
-The header, navigation, search form and footer do. Product lists, the cart and checkout need JavaScript.
+**Does it work without JavaScript?** The header, navigation, search form and footer do. Product lists, the cart and checkout need JavaScript.
 
 ## Browser support
 
