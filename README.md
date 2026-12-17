@@ -1,13 +1,13 @@
-# Sitara Store: Free HTML Ecommerce Store Template
+# Sitara Store: free HTML ecommerce store template with cart and cash on delivery checkout
 
-A free, multi-page **ecommerce store template in plain HTML, CSS and vanilla JavaScript**. It has a home page, a category page with filters and sorting, a product page with colour and size variants and an image gallery, a shopping cart saved in `localStorage`, a checkout with **cash on delivery (COD)** and a list of Pakistani cities, an order success page and a 404 page. Prices are in **PKR**. Light and dark themes are included, and there are no frameworks, no build step, no CDN and no trackers.
+Sitara Store is a free, open-source **ecommerce store template in plain HTML, CSS and vanilla JavaScript** for developers and small shops that need a complete online store front end, built by [Muhammad Asim Saleem](https://www.asimsaleem.dev). It has a home page, a category page with filters and sorting, a product page with colour and size variants and an image gallery, a shopping cart saved in `localStorage`, a checkout with **cash on delivery (COD)** and a list of Pakistani cities, an order success page and a 404 page. Prices are in **PKR**. Light and dark themes are included, and there are no frameworks, no build step, no CDN and no trackers.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-0f5c4d.svg)](LICENSE)
 ![No dependencies](https://img.shields.io/badge/runtime%20dependencies-0-1c6e40.svg)
 ![HTML CSS JS](https://img.shields.io/badge/stack-HTML%20%2B%20CSS%20%2B%20JS-b8731a.svg)
 [![CI](https://github.com/asimcreative/ecommerce-store-template/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/ecommerce-store-template/actions/workflows/ci.yml)
 
-**Live demo:** <https://asimcreative.github.io/ecommerce-store-template/>
+**Live demo:** <https://asimcreative.github.io/ecommerce-store-template/> · **Run locally:** `git clone https://github.com/asimcreative/ecommerce-store-template.git && cd ecommerce-store-template && npm start`
 
 ![Sitara Store home page with a hero banner, a pashmina shawl and a waistcoat](assets/img/og-image.png)
 
@@ -179,17 +179,33 @@ npm test
 
 ## FAQ
 
-**Is this a real shop? Can it take payments?** It is a front-end template. Orders are saved in the browser to show the full flow. Connect the checkout to your own backend or platform to take real orders (see "Connect a real backend").
+### Is the Sitara Store template free?
 
-**Can I use it with Laravel, WordPress or Shopify?** Yes. Copy the HTML into Blade views, a WordPress theme or Liquid templates and feed the same data shape from your backend. The CSS and the pure modules in `assets/js/lib/` do not depend on how the data arrives.
+Yes. It is open source under the [MIT licence](LICENSE), so you can use it for personal and client stores. Keep the licence notice in the source; the footer credit can be removed.
 
-**How do I change the currency?** Change `formatPKR()` in `assets/js/lib/money.js` (for example the `Rs` symbol) and the prices in `data/`. All amounts are whole numbers, which suits rupees; for currencies with cents, store amounts in cents and divide when formatting.
+### Is this a real shop? Can it take payments?
 
-**Why is cash on delivery not available for my order?** The demo limits COD to Rs 50,000 (`maxOrder` in `data/store.json`), which is common for couriers in Pakistan. Raise or remove the limit there.
+It is a front-end template. Orders are saved in the browser to show the full flow. Connect the checkout to your own backend or platform to take real orders (see "Connect a real backend").
 
-**Why do products have drawings instead of photos?** So the template ships with no stock photos and no image requests. Replace the `productArt()` calls (in `assets/js/ui.js` and the page modules) with `<img>` tags for your own photos.
+### Can I use it with Laravel, WordPress or Shopify?
 
-**Does it work without JavaScript?** The header, navigation, search form and footer do. Product lists, the cart and checkout need JavaScript.
+Yes. Copy the HTML into Blade views, a WordPress theme or Liquid templates and feed the same data shape from your backend. The CSS and the pure modules in `assets/js/lib/` do not depend on how the data arrives.
+
+### How do I change the currency?
+
+Change `formatPKR()` in `assets/js/lib/money.js` (for example the `Rs` symbol) and the prices in `data/`. All amounts are whole numbers, which suits rupees; for currencies with cents, store amounts in cents and divide when formatting.
+
+### Why is cash on delivery not available for my order?
+
+The demo limits COD to Rs 50,000 (`maxOrder` in `data/store.json`), which is common for couriers in Pakistan. Raise or remove the limit there.
+
+### Why do products have drawings instead of photos?
+
+So the template ships with no stock photos and no image requests. Replace the `productArt()` calls (in `assets/js/ui.js` and the page modules) with `<img>` tags for your own photos.
+
+### Does it work without JavaScript?
+
+The header, navigation, search form and footer do. Product lists, the cart and checkout need JavaScript.
 
 ## Browser support
 
