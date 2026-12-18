@@ -6,15 +6,17 @@ import { formatPKR } from './money.js';
 /**
  * Normalises a Pakistani mobile number to 03XXXXXXXXX.
  * Accepts 0300 1234567, 0300-1234567, +92 300 1234567, 923001234567,
- * 0092 300 1234567 and 3001234567. Returns null for anything else.
+ * 0092 300 1234567 and 3001234567, and the country code followed by the
+ * trunk 0 that many people type (+92 0300 1234567, 0092 0300 1234567).
+ * Returns null for anything else.
  */
 export function normalizeMobile(input) {
   let digits = String(input ?? '').replace(/[\s\-().]/g, '');
   if (digits.startsWith('+')) digits = digits.slice(1);
   if (!/^\d+$/.test(digits)) return null;
   if (digits.startsWith('0092')) digits = digits.slice(4);
-  else if (digits.startsWith('92') && digits.length === 12) digits = digits.slice(2);
-  else if (digits.startsWith('0')) digits = digits.slice(1);
+  else if (digits.startsWith('92') && digits.length >= 12) digits = digits.slice(2);
+  if (digits.startsWith('0')) digits = digits.slice(1);
   return /^3\d{9}$/.test(digits) ? `0${digits}` : null;
 }
 
