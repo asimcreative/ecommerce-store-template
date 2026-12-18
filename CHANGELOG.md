@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- Checkout rejected Pakistani mobile numbers typed with both the country code and the leading 0, such as `+92 0300 1234567` or `0092 0300 1234567`, a very common way of writing them. They are now accepted and saved as `03001234567`.
+
 ## 1.0.0 - 2026-12-16
 
 ### Added

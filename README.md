@@ -26,7 +26,7 @@ Sitara Store is a free, open-source **ecommerce store template in plain HTML, CS
 ## Features
 
 - **Real store logic, tested:** prices in whole rupees (no floating point errors), variant prices (a King bedsheet costs more than a Single), stock limits per variant, a per-line maximum, percentage, fixed and free-delivery coupons with caps and minimums, delivery fees by city zone, free delivery over a threshold and a cash on delivery fee and order limit.
-- **Made for Pakistan:** PKR formatting (`Rs 12,500`), cash on delivery, bank transfer with IBAN details, JazzCash and Easypaisa as mobile wallet options, mobile number validation that accepts `0300 1234567`, `+92 300 1234567` and `923001234567`, five digit postal codes and 172 cities with their provinces.
+- **Made for Pakistan:** PKR formatting (`Rs 12,500`), cash on delivery, bank transfer with IBAN details, JazzCash and Easypaisa as mobile wallet options, mobile number validation that accepts `0300 1234567`, `+92 300 1234567`, `+92 0300 1234567` and `923001234567`, five digit postal codes and 172 cities with their provinces.
 - **Cart in `localStorage`:** survives reloads and stays in sync across open tabs. If storage is blocked, the store still works for the current page. Prices are never stored in the cart: they are read from the catalogue every time, so a changed price or a sold-out item is noticed.
 - **Product art without photos:** every product is drawn as an SVG in the colour of the chosen variant, with front, close-up and fabric views. Nothing is downloaded from other sites. Swap in your own photos when you have them.
 - **Data from JSON:** products, categories, cities and store settings live in `data/`. Swap the `fetch` calls in `assets/js/data.js` for your API.
