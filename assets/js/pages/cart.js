@@ -160,7 +160,7 @@ couponForm.addEventListener('submit', (event) => {
   input.removeAttribute('aria-invalid');
   writeCart({ ...readCart(), coupon: coupon.code });
   input.value = '';
-  const { lines } = resolveLines(readCart(), products);
+  const { lines } = resolveLines(readCart(), products, { maxQty: settings.maxQtyPerLine || DEFAULT_MAX_QTY });
   const totals = cartTotals(lines, settings, { couponCode: coupon.code });
   couponMsg.className = totals.couponError ? 'coupon-msg error' : 'coupon-msg ok';
   couponMsg.textContent = totals.couponError ? `${coupon.code}: ${totals.couponError}` : `${coupon.code} applied.`;
