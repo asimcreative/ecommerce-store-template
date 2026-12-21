@@ -1,6 +1,6 @@
 {
   "name": "ecommerce-store-template",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A free multi-page ecommerce store template in plain HTML, CSS and vanilla JavaScript: home, category filters and sorting, product page with variants and gallery, localStorage cart, checkout with cash on delivery and Pakistani cities, order success and 404. PKR prices, light and dark themes, no frameworks.",
   "private": true,
   "type": "module",
