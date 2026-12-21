@@ -7,6 +7,7 @@ All notable changes to this project are documented in this file. The format foll
 ### Fixed
 
 - Checkout rejected Pakistani mobile numbers typed with both the country code and the leading 0, such as `+92 0300 1234567` or `0092 0300 1234567`, a very common way of writing them. They are now accepted and saved as `03001234567`.
+- Setting `maxQtyPerLine` in `data/store.json` above 10 had no effect: the cart was cut back to 10 per line every time it was read from storage. The store's own limit now decides, also in the discount code message on the cart page.
 
 ## 1.0.0 - 2026-12-16
 

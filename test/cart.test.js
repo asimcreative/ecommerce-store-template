@@ -69,7 +69,21 @@ test('normalizeCart repairs whatever is in storage', () => {
       null,
     ],
   });
-  assert.deepEqual(repaired, { coupon: 'WELCOME10', items: [{ key: 'k1::K1-M', productId: 'k1', sku: 'K1-M', qty: 10 }] });
+  assert.deepEqual(repaired, { coupon: 'WELCOME10', items: [{ key: 'k1::K1-M', productId: 'k1', sku: 'K1-M', qty: 13 }] });
+  assert.equal(resolveLines(repaired, products).lines[0].qty, 5, 'the shipped quantity is still capped by stock');
+});
+
+test('a store limit above the default survives saving and reading the cart', () => {
+  const maxQty = 25;
+  const { cart, added } = addItem(emptyCart(), { productId: 'm1', sku: 'M1', qty: 20 }, { stock: 50, maxQty });
+  assert.equal(added, 20);
+  const reloaded = normalizeCart(JSON.parse(JSON.stringify(cart)));
+  const [line] = resolveLines(reloaded, products, { maxQty }).lines;
+  assert.deepEqual([line.qty, line.issue], [20, null]);
+  // A lower limit still applies to what is already in the cart.
+  assert.equal(resolveLines(reloaded, products, { maxQty: 4 }).lines[0].qty, 4);
+  // Junk in storage cannot grow without bound.
+  assert.equal(normalizeCart({ items: [{ productId: 'm1', sku: 'M1', qty: 1e12 }] }).items[0].qty, 9999);
 });
 
 test('resolveLines prices lines and flags stock problems', () => {

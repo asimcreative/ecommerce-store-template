@@ -8,6 +8,11 @@ import { formatPKR } from './money.js';
 
 export const DEFAULT_MAX_QTY = 10;
 
+// Sanity limit for quantities read from storage. The store's own limit
+// (maxQtyPerLine in data/store.json) is applied when lines are added,
+// changed and priced, so it must not be cut to the default here.
+const MAX_STORED_QTY = 9999;
+
 export function emptyCart() {
   return { items: [], coupon: null };
 }
@@ -23,11 +28,11 @@ export function normalizeCart(raw) {
   const seen = new Map();
   for (const item of raw.items) {
     if (!item || typeof item.productId !== 'string' || typeof item.sku !== 'string') continue;
-    const qty = clampQty(item.qty, DEFAULT_MAX_QTY);
+    const qty = clampQty(item.qty, MAX_STORED_QTY);
     if (qty < 1) continue;
     const key = variantKey(item.productId, item.sku);
     const existing = seen.get(key);
-    if (existing) existing.qty = Math.min(existing.qty + qty, DEFAULT_MAX_QTY);
+    if (existing) existing.qty = Math.min(existing.qty + qty, MAX_STORED_QTY);
     else seen.set(key, { key, productId: item.productId, sku: item.sku, qty });
   }
   const coupon = typeof raw.coupon === 'string' && raw.coupon.trim() ? raw.coupon.trim().toUpperCase() : null;
