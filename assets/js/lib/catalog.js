@@ -92,7 +92,8 @@ function searchText(product, categoryName = '') {
  * { category, q, min, max, sizes: [], colors: [], inStock, onSale }
  * - q matches when every word appears in the name, description, colours or details.
  * - min / max compare against the lowest variant price.
- * - sizes and colours match when at least one variant has that option.
+ * - sizes and colours match when the product comes in at least one of them. With
+ *   inStock, a variant in a chosen size and a chosen colour must be in stock.
  */
 export function filterProducts(products, filters = {}, categories = []) {
   const words = normalize(filters.q).split(/\s+/).filter(Boolean);
@@ -113,7 +114,9 @@ export function filterProducts(products, filters = {}, categories = []) {
     if (max !== null && low > max) return false;
     if (sizes.length && !(product.sizes || []).some((s) => sizes.includes(s))) return false;
     if (colors.length && !(product.colors || []).some((c) => colors.includes(normalize(c.name)))) return false;
-    if (filters.inStock && !isInStock(product)) return false;
+    if (filters.inStock && !(product.variants || []).some((v) => v.stock > 0
+      && (!sizes.length || sizes.includes(v.size))
+      && (!colors.length || colors.includes(normalize(v.color))))) return false;
     if (filters.onSale && !isOnSale(product)) return false;
     return true;
   });
