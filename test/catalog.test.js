@@ -103,6 +103,16 @@ test('filterProducts by category, search, price, size, colour, stock and sale', 
   assert.equal(filterProducts(all, {}).length, 3);
 });
 
+test('filterProducts with "in stock" looks at the chosen size and colour', () => {
+  // The white kurta is sold out in M, but the navy one is not.
+  const ids = (filters) => filterProducts([kurta, lamp, mug], { inStock: true, ...filters }).map((p) => p.id);
+  assert.deepEqual(ids({ sizes: ['M'], colors: ['white'] }), [], 'white M is sold out');
+  assert.deepEqual(ids({ sizes: ['M'], colors: ['navy'] }), ['k1']);
+  assert.deepEqual(ids({ sizes: ['M', 'L'], colors: ['white'] }), ['k1'], 'white L is in stock');
+  assert.deepEqual(ids({ sizes: ['M'] }), ['k1']);
+  assert.deepEqual(filterProducts([kurta], { sizes: ['M'], colors: ['white'] }).map((p) => p.id), ['k1'], 'sold out variants are listed without the filter');
+});
+
 test('sortProducts is stable and does not change its input', () => {
   const all = [kurta, lamp, mug];
   assert.deepEqual(sortProducts(all, 'price-asc').map((p) => p.id), ['m1', 'k1', 'l1']);
